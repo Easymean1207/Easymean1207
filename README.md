@@ -1,4 +1,4 @@
-## 프론트엔드 개발자를 지향하는 이지민입니다.😉
+## 프론트엔드 개발자를 지향하는 이지민입니다.
 
 <!-- - 🔭 I’m currently working on 
 - 🌱 I’m currently learning ... 
@@ -9,6 +9,7 @@
 ### 📖 I'm recording my study in: [![Velog Badge](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@easymean1207)
 <!-- - 😄 Pronouns: ...
 - ⚡ Fun fact: ... -->
+[![velog](https://velo-card.profilecard.workers.dev/api?name=easymean1207&layout=thumbnail&theme=dark&count=2&scale=0.8&hide_tags=true)](https://velog.io/@easymean1207)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Easymean1207&layout=compact&theme=tokyonight)](https://github.com/Pranesh-2005/github-readme-stats)
 [![GitHub stats](https://github-stats-extended.vercel.app/api?username=Easymean1207&show_icons=true&theme=tokyonight)](https://github.com/pranesh-2005/github-readme-stats-fast)
@@ -20,6 +21,7 @@
 <!-- 1. username은 wakatime에서 가입한 계정을 기재한다. wakatime 사이트에서 github 계정과 연동하기때문이다. -->
 <!-- 2. 끝단의 () 링크는 배너클릭 시 연결되는 곳으로 기능동작과 관계없다. 개인github 사이트도 좋고, 아예 생략해도된다. -->
 </br>
+
 <h3> 🚀 Skills 🚀 </h3>
 <a href="" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/></a>
 <a href="" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/></a>
